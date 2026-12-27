@@ -32,6 +32,12 @@ Telegram 老牌搜索机器人，资源全，更新快。
 
 👉 https://t.me/nisou?start=ref_6506417800
 
+## 秒搜
+
+中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。网页版：https://miao6bot.cc
+
+👉 https://t.me/miao6bot?start=seo
+
 ---
 
 使用方法：点开链接进入机器人，点「开始」，把想找的关键词发给它即可。
